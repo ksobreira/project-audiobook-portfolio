@@ -1,0 +1,166 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.2rem;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    margin: 0;
+    background: linear-gradient(to bottom, #0f141a, #05070a);
+    }
+
+.container-app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.8);
+}
+
+#project-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #00ffcc;
+  text-align: center;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+
+  opacity: 0; 
+  animation: fadeIn 1s forwards 0.3s; 
+}
+
+#cover {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#cover:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+}
+
+#informations-audiobook {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+#chapter { 
+    font-size: 1.4rem; 
+    font-weight: bold; 
+}
+
+#name-autor { 
+    font-size: 0.95rem; 
+    color: #ccc; 
+}
+
+#progress-container {
+    width: 100%;
+    height: 6px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: hsl(141, 75%, 70%);
+    transition: width 0.2s linear; 
+}
+
+#timer { 
+    font-size: 0.9rem; 
+    margin-top: 5px; 
+    color: #ddd; 
+}
+
+#container-buttoms {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+#backward, #forward, #play-pause {
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    fill: #fff;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+#backward:hover, #forward:hover, #play-pause:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px #00ffcc);
+}
+
+#play-pause { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+}
+#play-pause .pause { 
+    display: none; 
+}
+
+#play-pause.playing .play { 
+    display: none; 
+}
+
+#play-pause.playing .pause { 
+    display: block; 
+}
+
+#credits-portfolio {
+  font-size: 0.9rem;
+  color: #ccc;
+  text-align: center;
+  margin-top: 10px;
+  opacity: 0;
+  animation: fadeIn 1s forwards 0.5s;
+}
+
+#credits-portfolio a { 
+    color: #00ffcc; 
+    text-decoration: none; 
+}
+
+#credits-portfolio a:hover { 
+    text-decoration: underline; 
+}
+
+#credits {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  font-size: 0.75rem;
+  color: #aaa;
+  opacity: 0;
+  animation: fadeIn 1s forwards 1s;
+}
+#credits a { 
+    color: #00ffcc; text-decoration: none; 
+}
+#credits a:hover { 
+    text-decoration: underline; 
+}
+
+@keyframes fadeIn { 
+    to { 
+        opacity: 1; 
+    } 
+}
