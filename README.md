@@ -19,6 +19,11 @@ Um reprodutor de audiobooks online, desenvolvido como portfólio pessoal com bas
 3. Utilize os botões para reproduzir os capítulos do audiobook.
 4. Os áudios estão localizados na pasta `/audios/`.
 
+## Observação sobre o deploy
+- O projeto funciona corretamente em ambiente local, incluindo a reprodução de áudio.
+- No entanto, ao ser publicado via GitHub Pages, a funcionalidade de áudio não é executada corretamente devido a limitações na forma como o GitHub Pages lida com arquivos de mídia e caminhos relativos.
+- Este ponto está mapeado como melhoria futura, incluindo ajustes na estrutura de arquivos ou migração do deploy para outra plataforma.
+
 ## Estrutura do projeto
 /project-audiobook
 │
