@@ -1,5 +1,5 @@
 # Project Audiobook
-Um reprodutor de audiobooks online, desenvolvido como portfólio pessoal com base e conceitos aprendidos em um curso da Hashtag Treinamentos. O site permite reproduzir capítulos de um livro, com controle de play/pause, avançar/retroceder capítulos, barra de progresso e temporizador.
+Um reprodutor de audiobooks online, desenvolvido como projeto simples com base e conceitos aprendidos de HTML, CSS e JavaScript em um curso da Hashtag Treinamentos. O site permite reproduzir capítulos de um livro, com controle de play/pause, avançar/retroceder capítulos, barra de progresso e temporizador.
 
 ## Funcionalidades
 - Reproduzir áudio de capítulos de um audiobook.
